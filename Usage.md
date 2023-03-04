@@ -1,5 +1,4 @@
 # Beat Ruler Standalone
-***
 A Vegas-like Beats and Measures ruler to help with timing.
 
 Usage : 
